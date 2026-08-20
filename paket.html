@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Paket Seminar Kit & Corporate Gift | NAMA BRAND</title>
+    <!-- Favicon Browser Icon -->
+    <link rel="icon" type="image/jpeg" href="assets/img/logo/logo-browser.jpeg" />
+    <link rel="shortcut icon" type="image/jpeg" href="assets/img/logo/logo-browser.jpeg" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f8f9ff",
+                        "outline-variant": "#c4c6ce",
+                        "surface-container-high": "#e1e8f9",
+                        "on-surface-variant": "#44474d",
+                        "surface-container-low": "#eff3ff",
+                        "tertiary-fixed-dim": "#cbc6bb",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#49473e",
+                        "on-primary-fixed-variant": "#364764",
+                        "surface-dim": "#d2daeb",
+                        "on-tertiary-container": "#8a867c",
+                        "surface-container": "#e6eeff",
+                        "primary-fixed-dim": "#b5c7ea",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#584400",
+                        "inverse-primary": "#b5c7ea",
+                        "surface-container-highest": "#dbe3f3",
+                        "on-secondary-container": "#735a00",
+                        "inverse-surface": "#29313d",
+                        "on-primary-container": "#7587a7",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#0b1f3a",
+                        "on-background": "#141c28",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#d6e3ff",
+                        "secondary-fixed": "#ffe08e",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#1d1c14",
+                        "tertiary-container": "#211f18",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#ecc246",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#4d5f7d",
+                        "secondary-container": "#fed255",
+                        "on-surface": "#141c28",
+                        "primary": "#000615",
+                        "surface": "#f8f9ff",
+                        "tertiary-fixed": "#e8e2d6",
+                        "secondary": "#755b00",
+                        "background": "#F7F1E5",
+                        "surface-custom": "#FFFDF8",
+                        "gold-light": "#DDBF5A",
+                        "gold-dark": "#9C7915",
+                        "muted-slate": "#687386",
+                        "outline": "#75777e",
+                        "inverse-on-surface": "#ebf1ff",
+                        "tertiary": "#080603",
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-fixed": "#071c36",
+                        "surface-variant": "#dbe3f3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Libre Caslon Text", "serif"],
+                        "display-lg-mobile": ["Libre Caslon Text", "serif"],
+                        "headline-md": ["Libre Caslon Text", "serif"],
+                        "headline-sm": ["Libre Caslon Text", "serif"],
+                        "title-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "label-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 16px rgba(11, 31, 58, 0.08)',
+                        'soft-hover': '0 8px 24px rgba(11, 31, 58, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F7F1E5;
+        }
+
+        .surface-card {
+            background-color: #FFFDF8;
+        }
+    </style>
+</head>
+
+<body class="font-body-md text-on-surface antialiased bg-background selection:bg-gold-light/30">
+    <script src="assets/js/preloader.js"></script>
+    <script src="assets/js/main-animation.js"></script>
+    <!-- TopNavBar -->
+    <nav class="bg-primary-container shadow-[0_4px_16px_rgba(11,31,58,0.08)] docked full-width top-0 sticky z-50">
+        <div
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <!-- Brand -->
+            <a href="index.html" class="flex items-center group py-0.5">
+                <img src="assets/img/favicon.png" alt="Logo NAMA BRAND"
+                    class="h-12 md:h-14 w-auto object-contain group-hover:scale-105 transition-transform" />
+            </a>
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="index.html">Beranda</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="tentang.html">Tentang Kami</a>
+
+                <!-- Dropdown Produk -->
+                <div class="relative group">
+                    <button
+                        class="flex items-center gap-1 text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md focus:outline-none transition-colors">
+                        <span>Produk</span>
+                        <span
+                            class="material-symbols-outlined text-sm transition-transform group-hover:rotate-180">expand_more</span>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full hidden group-hover:block w-64 bg-primary-container border border-outline-variant/20 shadow-lg rounded-md py-2 mt-1 z-50">
+                        <a href="produk.html"
+                            class="block px-4 py-2 text-sm text-white/90 hover:bg-white/10 hover:text-gold-light">Semua
+                            Produk</a>
+                        <a href="corporategits.html"
+                            class="block px-4 py-2 text-sm text-white/90 hover:bg-white/10 hover:text-gold-light">Corporate
+                            Gifts & Merchandise</a>
+                        <a href="seminarkit-custom.html"
+                            class="block px-4 py-2 text-sm text-white/90 hover:bg-white/10 hover:text-gold-light">Seminar
+                            Kit Custom</a>
+                    </div>
+                </div>
+
+                <a class="text-secondary-container font-bold border-b-2 border-secondary-container py-1 font-label-md text-label-md transition-colors"
+                    href="paket.html">Paket</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="galeri.html">Galeri</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="blog.html">Blog</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="kontak.html">Kontak</a>
+            </div>
+            <!-- Trailing Action -->
+            <div class="hidden md:block">
+                <a href="https://wa.me/" target="_blank"
+                    class="bg-[#25D366] hover:bg-[#1ebd59] text-white px-5 py-2.5 rounded-xl font-label-md text-label-md font-bold shadow-md hover:shadow-lg transition-all flex items-center gap-2">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                    </svg>
+                    Hubungi Kami
+                </a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+        <!-- Mobile Floating Popup Card Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden fixed left-auto right-4 top-16 w-64 z-50 bg-primary-container text-white rounded-xl p-3.5 shadow-2xl border border-gold-light/20">
+            <div class="space-y-1 font-body-md text-sm">
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="index.html">Beranda</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="tentang.html">Tentang Kami</a>
+
+                <!-- Mobile Produk Accordion -->
+                <div>
+                    <button id="mobile-produk-toggle"
+                        class="w-full flex items-center justify-between px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors focus:outline-none">
+                        <span>Produk</span>
+                        <span id="mobile-produk-arrow"
+                            class="material-symbols-outlined text-xs transition-transform duration-200">expand_more</span>
+                    </button>
+                    <div id="mobile-produk-list" class="hidden pl-3 pr-1 py-0.5 space-y-0.5">
+                        <a href="produk.html"
+                            class="block px-2.5 py-1.5 rounded text-xs text-white/80 hover:bg-white/10 hover:text-gold-light">Semua
+                            Produk</a>
+                        <a href="corporategits.html"
+                            class="block px-2.5 py-1.5 rounded text-xs text-white/80 hover:bg-white/10 hover:text-gold-light">Corporate
+                            Gifts</a>
+                        <a href="seminarkit-custom.html"
+                            class="block px-2.5 py-1.5 rounded text-xs text-white/80 hover:bg-white/10 hover:text-gold-light">Seminar
+                            Kit Custom</a>
+                    </div>
+                </div>
+
+                <a class="block px-3.5 py-2 rounded-lg bg-gold-light/15 text-gold-light font-bold transition-colors"
+                    href="paket.html">Paket</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="galeri.html">Galeri</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="blog.html">Blog</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="kontak.html">Kontak</a>
+            </div>
+
+            <div class="pt-2.5 mt-1.5 border-t border-white/10">
+                <a href="https://wa.me/" target="_blank"
+                    class="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd59] text-white py-2.5 px-3 rounded-lg font-bold text-center text-xs shadow-md transition-all">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                    </svg>
+                    Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </nav>
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileProdukToggle = document.getElementById('mobile-produk-toggle');
+        const mobileProdukList = document.getElementById('mobile-produk-list');
+        const mobileProdukArrow = document.getElementById('mobile-produk-arrow');
+
+        mobileMenuBtn?.addEventListener('click', function () {
+            mobileMenu?.classList.toggle('hidden');
+        });
+
+        mobileProdukToggle?.addEventListener('click', function () {
+            mobileProdukList?.classList.toggle('hidden');
+            mobileProdukArrow?.classList.toggle('rotate-180');
+        });
+    </script>
+
+    <!-- Page Banner -->
+    <section
+        class="text-white py-20 px-margin-mobile md:px-margin-desktop border-b border-gold-light/20 relative overflow-hidden">
+        <img src="assets/img/banner/main-banner.webp" alt="Banner Background"
+            class="absolute inset-0 w-full h-full object-cover object-center z-0" />
+        <div class="absolute inset-0 bg-black/60 z-10">
+        </div>
+        <div class="max-w-container-max mx-auto relative z-20 text-center">
+            <nav class="flex justify-center items-center gap-2 text-sm text-gold-light/90 mb-3 font-label-md">
+                <a href="index.html" class="hover:text-gold-light transition-colors">Beranda</a>
+                <span class="material-symbols-outlined text-xs">chevron_right</span>
+                <span class="text-white">Paket</span>
+            </nav>
+            <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-gold-light font-bold mb-4"> Paket
+            </h1>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16">
+
+        <!-- Intro Section -->
+        <section class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+            <span
+                class="text-xs font-bold text-gold-dark uppercase tracking-widest bg-gold-light/15 px-3.5 py-1.5 rounded-full inline-block">Paket
+                Pilihan</span>
+            <h2 class="font-headline-md text-headline-sm md:text-headline-md text-primary-container font-bold">Pilihan
+                Paket Hemat &amp; Praktis</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Temukan bundel seminar kit &amp; corporate gift terbaik yang dirancang efisien dan hemat biaya untuk
+                menyukseskan event instansi maupun perusahaan Anda.
+            </p>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Paket 1 -->
+            <div
+                class="surface-card rounded-xl border border-primary-container/10 overflow-hidden flex flex-col shadow-soft hover:shadow-soft-hover hover:border-gold-light/40 transition-all duration-300 group">
+                <div class="h-64 relative overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8VBiN5NGmHF2MW_K5Q3usiqzX7rXZzLus_TASubiw0rAnL-KE2bB5U6lF6wqditKeMFkXJm0sXEGsja2ftDuo7-S-XPPZxyLeVjyJUJeCVnvSB1Ayds3PfYixPk82h9GIA5lD9V_WZa4MGbJxcM8NtsumQToK7lvB9Z5-TCgy3UAeP_biPIHiEqbEWssZBQD-F3c68ahlbOtMVxdYoU5R4fHei0JsnYH6lgKMtfts4Q2q-p1X1jxs"
+                        alt="Paket Eksekutif"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3
+                        class="font-title-lg text-title-lg text-primary-container mb-2 font-bold group-hover:text-gold-dark transition-colors">
+                        Paket Eksekutif</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow text-sm leading-relaxed">
+                        Notebook kulit premium, pulpen metal eksklusif, tumbler stainless, box packaging custom.</p>
+
+                    <div class="mb-4">
+                        <p class="text-xs text-muted-slate font-medium">Mulai dari</p>
+                        <p class="font-headline-sm text-headline-sm text-gold-dark font-bold">Rp 150.000<span
+                                class="text-xs text-on-surface-variant font-normal">/pcs</span></p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-outline-variant/20">
+                        <a href="detail-paket.html"
+                            class="flex items-center justify-center gap-1 bg-primary-container/10 hover:bg-primary-container text-primary-container hover:text-gold-light py-2.5 px-3 rounded-lg font-bold text-xs transition-all text-center">
+                            <span class="material-symbols-outlined text-base">info</span>
+                            Detail Paket
+                        </a>
+                        <a href="https://wa.me/?text=Halo,%20saya%20tertarik%20dengan%20Paket%20Eksekutif"
+                            target="_blank"
+                            class="flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#1ebd59] text-white py-2.5 px-3 rounded-lg font-bold text-xs shadow-sm hover:shadow-md transition-all text-center">
+                            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                            </svg>
+                            Pesan Sekarang
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paket 2 -->
+            <div
+                class="surface-card rounded-xl border border-primary-container/10 overflow-hidden flex flex-col shadow-soft hover:shadow-soft-hover hover:border-gold-light/40 transition-all duration-300 group relative">
+                <div
+                    class="absolute top-4 right-4 z-10 bg-gold-light text-primary-container px-3 py-1 rounded-md text-xs font-bold tracking-wider shadow-sm">
+                    BEST SELLER</div>
+                <div class="h-64 relative overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoCNZ3Zeu1DpHPm7W9mgcycE12TXJXdSIAaCl_zzEfFzZ9Rc5c4pKr6VLTryjYAP2eMtdXB1yeKPLiMQYsgWO6p4SgrtnbDDkyZu89uC6pdVXohFmnJTwTJ20y5ex080oSHSQNyMjpRIxcGo1fpvyru31H0p_4dh4vNk-ZeNZrX-LNPOKTVPksV-A1X5JxJv4NXgUn-vrM9NAFgyBm-2xBEpHAl1fPXdyS8KtvhtRYpGzdLXaFPTUU"
+                        alt="Paket Seminar Basic"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3
+                        class="font-title-lg text-title-lg text-primary-container mb-2 font-bold group-hover:text-gold-dark transition-colors">
+                        Paket Seminar Basic</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow text-sm leading-relaxed">
+                        Tote bag kanvas, blocknote A5, pulpen standar, lanyard custom sablon.</p>
+
+                    <div class="mb-4">
+                        <p class="text-xs text-muted-slate font-medium">Mulai dari</p>
+                        <p class="font-headline-sm text-headline-sm text-gold-dark font-bold">Rp 45.000<span
+                                class="text-xs text-on-surface-variant font-normal">/pcs</span></p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-outline-variant/20">
+                        <a href="detail-paket.html"
+                            class="flex items-center justify-center gap-1 bg-primary-container/10 hover:bg-primary-container text-primary-container hover:text-gold-light py-2.5 px-3 rounded-lg font-bold text-xs transition-all text-center">
+                            <span class="material-symbols-outlined text-base">info</span>
+                            Detail Paket
+                        </a>
+                        <a href="https://wa.me/?text=Halo,%20saya%20tertarik%20dengan%20Paket%20Seminar%20Basic"
+                            target="_blank"
+                            class="flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#1ebd59] text-white py-2.5 px-3 rounded-lg font-bold text-xs shadow-sm hover:shadow-md transition-all text-center">
+                            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                            </svg>
+                            Pesan Sekarang
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paket 3 -->
+            <div
+                class="surface-card rounded-xl border border-primary-container/10 overflow-hidden flex flex-col shadow-soft hover:shadow-soft-hover hover:border-gold-light/40 transition-all duration-300 group">
+                <div class="h-64 relative overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKYGgXT6yRWd7zhRUUDzirkIPNxLnyb9lEIOR_PdFHLkRQgIt2vu40dP_ER7u-oXKVzHbMKdfUHjmJGCm8zoBuNIU7xHdMDqHwWbBD6H8FQUAeBLLGNB5a15JSSB_YZlgPaj4oh1Slymb2gssPKIT2PGcQcOIb2edNBzJ0xqtU1s5MkHAylwl2HCebkrfWQwbSUW2vq8lWpgV0Wlb2jUfcWxemJB-DP-qZ29--cAHGbu5G88maweU6"
+                        alt="Paket VIP Gift"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3
+                        class="font-title-lg text-title-lg text-primary-container mb-2 font-bold group-hover:text-gold-dark transition-colors">
+                        Paket VIP Gift</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow text-sm leading-relaxed">
+                        Set kado eksklusif lengkap dengan thermos ceramic, wireless charger, dan hardbox pita.</p>
+
+                    <div class="mb-4">
+                        <p class="text-xs text-muted-slate font-medium">Mulai dari</p>
+                        <p class="font-headline-sm text-headline-sm text-gold-dark font-bold">Rp 250.000<span
+                                class="text-xs text-on-surface-variant font-normal">/pcs</span></p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-outline-variant/20">
+                        <a href="detail-paket.html"
+                            class="flex items-center justify-center gap-1 bg-primary-container/10 hover:bg-primary-container text-primary-container hover:text-gold-light py-2.5 px-3 rounded-lg font-bold text-xs transition-all text-center">
+                            <span class="material-symbols-outlined text-base">info</span>
+                            Detail Paket
+                        </a>
+                        <a href="https://wa.me/?text=Halo,%20saya%20tertarik%20dengan%20Paket%20VIP%20Gift"
+                            target="_blank"
+                            class="flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#1ebd59] text-white py-2.5 px-3 rounded-lg font-bold text-xs shadow-sm hover:shadow-md transition-all text-center">
+                            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                            </svg>
+                            Pesan Sekarang
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Global WhatsApp CTA Banner -->
+    <section class="py-12 px-margin-mobile md:px-margin-desktop">
+        <div
+            class="max-w-4xl mx-auto bg-gradient-to-r from-primary-container via-primary-container/95 to-primary-container text-white rounded-2xl p-8 md:p-10 shadow-soft text-center relative overflow-hidden border border-gold-light/20">
+            <div class="relative z-10 max-w-2xl mx-auto space-y-4">
+                <h2 class="font-headline-md text-headline-sm md:text-headline-md text-gold-light font-bold">Siap Membuat
+                    Seminar Kit Anda?</h2>
+                <p class="font-body-md text-body-md text-white/80 max-w-xl mx-auto text-sm md:text-base">Hubungi tim
+                    ahli kami untuk konsultasi sampel produk, simulasi desain logo, dan penawaran harga terbaik sesuai
+                    anggaran Anda.</p>
+                <div class="pt-2">
+                    <a href="https://wa.me/" target="_blank"
+                        class="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebd59] text-white px-6 py-3 rounded-xl font-bold text-sm md:text-base shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                        </svg>
+                        Hubungi Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-container border-t border-outline-variant/20 w-full text-white">
+        <div
+            class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="flex flex-col space-y-4">
+                <a href="index.html" class="text-headline-sm font-headline-sm font-bold text-gold-light">NAMA BRAND</a>
+                <p class="font-body-md text-body-md text-white/80">Solusi terpercaya pembuatan Seminar Kit, Corporate
+                    Gift, dan Merchandise custom berkualitas tinggi untuk instansi dan perusahaan nasional.</p>
+                <p class="text-xs text-white/50">© 2026 NAMA BRAND. All rights reserved.</p>
+            </div>
+            <div class="flex flex-col space-y-3">
+                <h4 class="font-label-md text-label-md text-gold-light font-bold mb-2">Navigasi Utama</h4>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="index.html">Beranda</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="tentang.html">Tentang Kami</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="produk.html">Katalog Produk</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="paket.html">Paket Hemat</a>
+            </div>
+            <div class="flex flex-col space-y-3">
+                <h4 class="font-label-md text-label-md text-gold-light font-bold mb-2">Kategori Produk</h4>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="seminarkit-custom.html">Seminar Kit Custom</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="corporategits.html">Corporate Gifts VIP</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="galeri.html">Galeri Portofolio</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="blog.html">Blog & Wawasan</a>
+            </div>
+            <div class="flex flex-col space-y-3">
+                <h4 class="font-label-md text-label-md text-gold-light font-bold mb-2">Hubungi Kami</h4>
+                <p class="text-sm text-white/70">Jl. Raya Utama No. 123, Jakarta</p>
+                <p class="text-sm text-white/70">WhatsApp: +62 812-3456-7890</p>
+                <p class="text-sm text-white/70">Email: info@namabrand.com</p>
+                <a href="kontak.html"
+                    class="inline-block bg-gold-light text-primary-container px-4 py-2 rounded text-xs font-bold hover:bg-gold-dark hover:text-white transition-all text-center mt-2">Halaman
+                    Kontak</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

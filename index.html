@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <!-- Favicon Browser Icon -->
+    <link rel="icon" type="image/jpeg" href="assets/img/logo/logo-browser.jpeg" />
+    <link rel="shortcut icon" type="image/jpeg" href="assets/img/logo/logo-browser.jpeg" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f8f9ff",
+                        "outline-variant": "#c4c6ce",
+                        "surface-container-high": "#e1e8f9",
+                        "on-surface-variant": "#44474d",
+                        "surface-container-low": "#eff3ff",
+                        "tertiary-fixed-dim": "#cbc6bb",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#49473e",
+                        "on-primary-fixed-variant": "#364764",
+                        "surface-dim": "#d2daeb",
+                        "on-tertiary-container": "#8a867c",
+                        "surface-container": "#e6eeff",
+                        "primary-fixed-dim": "#b5c7ea",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#584400",
+                        "inverse-primary": "#b5c7ea",
+                        "surface-container-highest": "#dbe3f3",
+                        "on-secondary-container": "#735a00",
+                        "inverse-surface": "#29313d",
+                        "on-primary-container": "#7587a7",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#0b1f3a",
+                        "on-background": "#141c28",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#d6e3ff",
+                        "secondary-fixed": "#ffe08e",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#1d1c14",
+                        "tertiary-container": "#211f18",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#ecc246",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#4d5f7d",
+                        "secondary-container": "#fed255",
+                        "on-surface": "#141c28",
+                        "primary": "#000615",
+                        "surface": "#f8f9ff",
+                        "tertiary-fixed": "#e8e2d6",
+                        "secondary": "#755b00",
+                        "background": "#F7F1E5", /* Custom override for Cream Background */
+                        "surface-custom": "#FFFDF8", /* Cream Surface */
+                        "gold-light": "#DDBF5A",
+                        "gold-dark": "#9C7915",
+                        "muted-slate": "#687386",
+                        "outline": "#75777e",
+                        "inverse-on-surface": "#ebf1ff",
+                        "tertiary": "#080603",
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-fixed": "#071c36",
+                        "surface-variant": "#dbe3f3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Libre Caslon Text", "serif"],
+                        "display-lg-mobile": ["Libre Caslon Text", "serif"],
+                        "headline-md": ["Libre Caslon Text", "serif"],
+                        "headline-sm": ["Libre Caslon Text", "serif"],
+                        "title-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "label-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 16px rgba(11, 31, 58, 0.08)',
+                        'soft-hover': '0 8px 24px rgba(11, 31, 58, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F7F1E5;
+            /* Level 0 Base Cream */
+        }
+
+        .surface-card {
+            background-color: #FFFDF8;
+            /* Level 1 Cream Surface */
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0%);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 25s linear infinite;
+        }
+
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+
+<body class="font-body-md text-on-surface antialiased bg-background selection:bg-gold-light/30">
+    <script src="assets/js/preloader.js"></script>
+    <script src="assets/js/main-animation.js"></script>
+    <!-- TopNavBar -->
+    <nav class="bg-primary-container shadow-[0_4px_16px_rgba(11,31,58,0.08)] docked full-width top-0 sticky z-50">
+        <div
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <!-- Brand -->
+            <a href="index.html" class="flex items-center group py-0.5">
+                <img src="assets/img/favicon.png" alt="Logo NAMA BRAND"
+                    class="h-12 md:h-14 w-auto object-contain group-hover:scale-105 transition-transform" />
+            </a>
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a class="text-secondary-container font-bold border-b-2 border-secondary-container py-1 font-label-md text-label-md transition-colors"
+                    href="index.html">Beranda</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="tentang.html">Tentang Kami</a>
+
+                <!-- Dropdown Produk -->
+                <div class="relative group">
+                    <button
+                        class="flex items-center gap-1 text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md focus:outline-none transition-colors">
+                        <span>Produk</span>
+                        <span
+                            class="material-symbols-outlined text-sm transition-transform group-hover:rotate-180">expand_more</span>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full hidden group-hover:block w-64 bg-primary-container border border-outline-variant/20 shadow-lg rounded-md py-2 mt-1 z-50">
+                        <a href="produk.html"
+                            class="block px-4 py-2 text-sm text-white/90 hover:bg-white/10 hover:text-gold-light">Semua
+                            Produk</a>
+                        <a href="corporategits.html"
+                            class="block px-4 py-2 text-sm text-white/90 hover:bg-white/10 hover:text-gold-light">Corporate
+                            Gifts & Merchandise</a>
+                        <a href="seminarkit-custom.html"
+                            class="block px-4 py-2 text-sm text-white/90 hover:bg-white/10 hover:text-gold-light">Seminar
+                            Kit Custom</a>
+                    </div>
+                </div>
+
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="paket.html">Paket</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="galeri.html">Galeri</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="blog.html">Blog</a>
+                <a class="text-white/80 hover:text-white border-b-2 border-transparent py-1 font-label-md text-label-md transition-colors"
+                    href="kontak.html">Kontak</a>
+            </div>
+            <!-- Trailing Action -->
+            <div class="hidden md:block">
+                <a href="https://wa.me/" target="_blank"
+                    class="bg-[#25D366] hover:bg-[#1ebd59] text-white px-5 py-2.5 rounded-xl font-label-md text-label-md font-bold shadow-md hover:shadow-lg transition-all flex items-center gap-2">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                    </svg>
+                    Hubungi Kami
+                </a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+        <!-- Mobile Floating Popup Card Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden fixed left-auto right-4 top-16 w-64 z-50 bg-primary-container text-white rounded-xl p-3.5 shadow-2xl border border-gold-light/20">
+            <div class="space-y-1 font-body-md text-sm">
+                <a class="block px-3.5 py-2 rounded-lg bg-gold-light/15 text-gold-light font-bold transition-colors"
+                    href="index.html">Beranda</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="tentang.html">Tentang Kami</a>
+
+                <!-- Mobile Produk Accordion -->
+                <div>
+                    <button id="mobile-produk-toggle"
+                        class="w-full flex items-center justify-between px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors focus:outline-none">
+                        <span>Produk</span>
+                        <span id="mobile-produk-arrow"
+                            class="material-symbols-outlined text-xs transition-transform duration-200">expand_more</span>
+                    </button>
+                    <div id="mobile-produk-list" class="hidden pl-3 pr-1 py-0.5 space-y-0.5">
+                        <a href="produk.html"
+                            class="block px-2.5 py-1.5 rounded text-xs text-white/80 hover:bg-white/10 hover:text-gold-light">Semua
+                            Produk</a>
+                        <a href="corporategits.html"
+                            class="block px-2.5 py-1.5 rounded text-xs text-white/80 hover:bg-white/10 hover:text-gold-light">Corporate
+                            Gifts</a>
+                        <a href="seminarkit-custom.html"
+                            class="block px-2.5 py-1.5 rounded text-xs text-white/80 hover:bg-white/10 hover:text-gold-light">Seminar
+                            Kit Custom</a>
+                    </div>
+                </div>
+
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="paket.html">Paket</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="galeri.html">Galeri</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="blog.html">Blog</a>
+                <a class="block px-3.5 py-2 rounded-lg text-white/80 hover:bg-white/10 hover:text-white font-medium transition-colors"
+                    href="kontak.html">Kontak</a>
+            </div>
+
+            <div class="pt-2.5 mt-1.5 border-t border-white/10">
+                <a href="https://wa.me/" target="_blank"
+                    class="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd59] text-white py-2.5 px-3 rounded-lg font-bold text-center text-xs shadow-md transition-all">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                    </svg>
+                    Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </nav>
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileProdukToggle = document.getElementById('mobile-produk-toggle');
+        const mobileProdukList = document.getElementById('mobile-produk-list');
+        const mobileProdukArrow = document.getElementById('mobile-produk-arrow');
+
+        mobileMenuBtn?.addEventListener('click', function () {
+            mobileMenu?.classList.toggle('hidden');
+        });
+
+        mobileProdukToggle?.addEventListener('click', function () {
+            mobileProdukList?.classList.toggle('hidden');
+            mobileProdukArrow?.classList.toggle('rotate-180');
+        });
+    </script>
+    <main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-16 pb-32">
+        <!-- 1. Hero Section -->
+        <section class="flex flex-col md:flex-row items-center gap-12 mb-[120px]">
+            <div class="w-full md:w-1/2 space-y-6">
+                <h1
+                    class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary-container">
+                    Solusi Seminar Kit, Corporate Gift &amp; Merchandise untuk Kebutuhan Event Profesional
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Tingkatkan kredibilitas event Anda dengan merchandise custom kualitas premium. Proses cepat, custom
+                    fleksibel, dan terpercaya untuk instansi serta korporasi.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <button
+                        class="bg-primary-container text-gold-light px-8 py-4 rounded-lg font-label-md text-label-md hover:shadow-soft-hover transition-shadow flex items-center gap-2">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        Chat via WhatsApp
+                    </button>
+                    <button
+                        class="bg-transparent border-[1.5px] border-primary-container text-primary-container px-8 py-4 rounded-lg font-label-md text-label-md hover:bg-primary-container/5 transition-colors">
+                        Lihat Katalog
+                    </button>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2">
+                <div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-soft">
+                    <img alt="Premium Corporate Gifts & Seminar Kits" class="object-cover w-full h-full"
+                        src="assets/img/banner/main-banner.webp" />
+                </div>
+            </div>
+        </section>
+        <!-- 2. Social Proof Bar (Animated Client Marquee Ticker) -->
+        <section
+            class="mb-[120px] py-10 border-y border-outline-variant/30 text-center overflow-hidden bg-white/40 rounded-2xl shadow-sm">
+            <p class="font-label-md text-xs md:text-sm text-gold-dark font-bold uppercase tracking-widest mb-6">
+                Dipercaya oleh 100+ Instansi &amp; Perusahaan Nasional
+            </p>
+
+            <!-- Infinite Smooth Marquee Container -->
+            <div class="relative w-full overflow-hidden flex items-center py-2">
+                <!-- Left/Right Gradient Fades -->
+                <div
+                    class="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-background to-transparent z-10 pointer-events-none">
+                </div>
+                <div
+                    class="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-background to-transparent z-10 pointer-events-none">
+                </div>
+
+                <div class="animate-marquee items-center gap-6 md:gap-10">
+                    <!-- First Set of Client Badges -->
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">account_balance</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Kementerian
+                                RI</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Instansi Pemerintah</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">corporate_fare</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">BUMN Persero</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Perusahaan Negara</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">apartment</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Bank Nasional</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Sektor Perbankan</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">business_center</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">PT Telkom
+                                Indonesia</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Telekomunikasi</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">domain</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Pertamina
+                                Group</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Energi &amp; Industri</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">school</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Universitas
+                                Negeri</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Institusi Pendidikan</span>
+                        </div>
+                    </div>
+
+                    <!-- Duplicated Set for Seamless Infinite Loop -->
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">account_balance</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Kementerian
+                                RI</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Instansi Pemerintah</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">corporate_fare</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">BUMN Persero</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Perusahaan Negara</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">apartment</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Bank Nasional</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Sektor Perbankan</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">business_center</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">PT Telkom
+                                Indonesia</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Telekomunikasi</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">domain</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Pertamina
+                                Group</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Energi &amp; Industri</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 bg-white px-6 py-3.5 rounded-xl border border-outline-variant/30 shadow-sm shrink-0 hover:border-gold-dark/50 hover:shadow-soft transition-all">
+                        <span class="material-symbols-outlined text-gold-dark text-3xl">school</span>
+                        <div class="text-left">
+                            <span class="font-bold text-xs md:text-sm text-primary-container block">Universitas
+                                Negeri</span>
+                            <span class="text-[10px] text-muted-slate font-medium">Institusi Pendidikan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 2b. Tentang Kami (About Us) Section -->
+        <section class="mb-[120px] flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2">
+                <div class="relative w-full aspect-square md:aspect-[4/5] rounded-xl overflow-hidden shadow-soft">
+                    <img alt="Tentang Kami" class="object-cover w-full h-full"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqkoIRVNra3Rjia7ZFpUNQtkL-ab84F33nNXErBWLg4Y2MAgcC0c42RnfKn-EU9OgLidjMGHAxr2Behks74xoEDDFRIds4BwQ-l4A0w_YplP01UNpPEThbY6td09BDDj9Dr4gIM4WS6HdIKwtmvI9Y-DbKImI9E0IvJgUJu63FXDzRl5yPdgfqZFCHp16tkl56g7wGdZeeUeQAdd9Qq3OCaCoCS8eusyf92fuvVNlJfz0NFeFgm8Mw" />
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-6">
+                <h2 class="font-headline-md text-headline-md text-primary-container">Tentang Kami</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">
+                    NAMA BRAND hadir sebagai mitra strategis perusahaan Anda dalam menyediakan solusi merchandise dan
+                    corporate gift premium. Berdiri dengan komitmen untuk memberikan kualitas terbaik, kami telah
+                    dipercaya oleh berbagai institusi dan perusahaan nasional.
+                </p>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                    Setiap produk kami dikurasi dan diproduksi dengan ketelitian tingkat tinggi, memastikan identitas
+                    brand Anda terpancar sempurna melalui setiap detail material. Mulai dari seminar kit eksekutif
+                    hingga bingkisan akhir tahun, kami mendedikasikan layanan kami untuk kesuksesan event profesional
+                    Anda.
+                </p>
+            </div>
+        </section>
+        <section class="mb-[120px]">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div
+                    class="surface-card p-8 rounded-xl border border-primary-container/10 shadow-soft text-center group hover:border-gold-light/60 hover:-translate-y-1.5 hover:shadow-soft-hover transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-container group-hover:text-gold-light transition-colors duration-300">
+                        <span
+                            class="material-symbols-outlined text-[32px] text-primary-container group-hover:text-gold-light group-hover:scale-110 transition-transform duration-300">tune</span>
+                    </div>
+                    <h3
+                        class="font-title-lg text-title-lg text-primary-container mb-3 group-hover:text-gold-dark transition-colors duration-300">
+                        Custom Fleksibel</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant text-sm">Sesuaikan logo, warna, dan
+                        material produk dengan identitas brand Anda.</p>
+                </div>
+                <div
+                    class="surface-card p-8 rounded-xl border border-primary-container/10 shadow-soft text-center group hover:border-gold-light/60 hover:-translate-y-1.5 hover:shadow-soft-hover transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-container group-hover:text-gold-light transition-colors duration-300">
+                        <span
+                            class="material-symbols-outlined text-[32px] text-primary-container group-hover:text-gold-light group-hover:scale-110 transition-transform duration-300">workspace_premium</span>
+                    </div>
+                    <h3
+                        class="font-title-lg text-title-lg text-primary-container mb-3 group-hover:text-gold-dark transition-colors duration-300">
+                        Kualitas Premium</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant text-sm">Memberikan kesan korporat
+                        eksklusif yang meningkatkan citra perusahaan.</p>
+                </div>
+                <div
+                    class="surface-card p-8 rounded-xl border border-primary-container/10 shadow-soft text-center group hover:border-gold-light/60 hover:-translate-y-1.5 hover:shadow-soft-hover transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-container group-hover:text-gold-light transition-colors duration-300">
+                        <span
+                            class="material-symbols-outlined text-[32px] text-primary-container group-hover:text-gold-light group-hover:scale-110 transition-transform duration-300">bolt</span>
+                    </div>
+                    <h3
+                        class="font-title-lg text-title-lg text-primary-container mb-3 group-hover:text-gold-dark transition-colors duration-300">
+                        Proses Cepat</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant text-sm">Inquiry via WhatsApp responsif
+                        untuk tenggat waktu acara yang ketat.</p>
+                </div>
+                <div
+                    class="surface-card p-8 rounded-xl border border-primary-container/10 shadow-soft text-center group hover:border-gold-light/60 hover:-translate-y-1.5 hover:shadow-soft-hover transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-container group-hover:text-gold-light transition-colors duration-300">
+                        <span
+                            class="material-symbols-outlined text-[32px] text-primary-container group-hover:text-gold-light group-hover:scale-110 transition-transform duration-300">verified</span>
+                    </div>
+                    <h3
+                        class="font-title-lg text-title-lg text-primary-container mb-3 group-hover:text-gold-dark transition-colors duration-300">
+                        Berpengalaman</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant text-sm">Terpercaya melayani
+                        multi-sektor dan kapasitas produksi volume besar.</p>
+                </div>
+            </div>
+        </section>
+        <!-- 3. Featured Categories (Bento Grid) -->
+        <section class="mb-[120px]">
+            <div class="mb-12 text-center">
+                <h2 class="font-headline-md text-headline-md text-primary-container mb-4">Kategori Pilihan</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant">Kurasi produk premium untuk berbagai
+                    kebutuhan institusi Anda.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+                <!-- Card 1: Large -->
+                <div
+                    class="surface-card rounded-xl border border-primary-container/5 shadow-soft hover:shadow-soft-hover hover:border-gold-light transition-all duration-300 md:col-span-2 md:row-span-2 relative overflow-hidden group cursor-pointer">
+                    <img alt="Seminar Kit"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        data-alt="An elegant, expansive composition of a premium Seminar Kit laid out on a clean white desk. Features include a bespoke canvas tote, an embossed leather journal, a premium metal pen, and a sleek customized lanyard. The lighting is bright and modern, creating a sophisticated corporate aesthetic with sharp, crisp details and a high-end feel."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0wZXKqtpkBf1dfu9vFajD_IVy1XJmf2_nmj1_jzqD968iDxwvCDw_6aKkePe5kDoPD77Dk17gwFG7vjq5tiVmTroVMNR9rJAXApF3S4LuvY7xDxT1xTMv4sW6NwbT4BGcjqS7SleONKtXtqjZbBrjbSZOjuyv6SY7mJY8s_udpfvCrt6VUX20oZDNunJoGn9VpfpvtAQPKZ8ObUDDfwd-s9qpV08a2DeRF_oo8E-OWu3SyxUHb6Km" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-primary-container/40 to-transparent">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
+                        <div>
+                            <span
+                                class="bg-primary-container/80 text-gold-light px-3 py-1 rounded text-xs font-semibold tracking-wider mb-3 inline-block backdrop-blur-sm">POPULER</span>
+                            <h3 class="font-headline-sm text-headline-sm text-white mb-2">Seminar Kit</h3>
+                            <p class="font-body-md text-body-md text-white/80 max-w-sm">Paket komprehensif untuk
+                                mendukung profesionalisme acara berskala besar.</p>
+                        </div>
+                        <span
+                            class="text-gold-light font-label-md text-label-md flex items-center gap-1 group-hover:translate-x-2 transition-transform">Lihat
+                            Detail <span class="material-symbols-outlined text-[16px]">arrow_forward</span></span>
+                    </div>
+                </div>
+                <!-- Card 2: Regular -->
+                <div
+                    class="surface-card rounded-xl border border-primary-container/5 shadow-soft hover:shadow-soft-hover hover:border-gold-light transition-all duration-300 relative overflow-hidden group cursor-pointer">
+                    <img alt="Corporate Gift"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        data-alt="A close-up shot of an exclusive Corporate Gift box. A sophisticated matte black gift box rests slightly open, revealing a high-end thermos, a premium leather cardholder, and a beautifully crafted fountain pen inside. The lighting is dramatic and moody, emphasizing the luxurious textures and the premium B2B nature of the items."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYDK27VqqM9zCWOI01e90T6MQxkbH2k7nk4b4pS_HThuGAqDdGgTMl55wQ7z41P0uTkqm6U50EjwoT8ecbt1krK8xQ0PmU-AxfskcMcoW-Z_USjzf-Ry6o5MWjwriV4Bdbsooe9guwYkiNmLgul68iKr7GUZKIdJKypOvrBbOFEq37uS_dSgOy33CAYkg1XQ1pUomdwzkk5ht-kbPueygAw14t7VBKSIFeWkyauYk17Vc9sc_wenCS" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary-container/80 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="font-title-lg text-title-lg text-white mb-1">Corporate Gift</h3>
+                        <p
+                            class="font-body-md text-body-md text-white/70 text-sm hidden group-hover:block transition-all">
+                            Hadiah eksklusif untuk VIP.</p>
+                    </div>
+                </div>
+                <!-- Card 3: Regular -->
+                <div
+                    class="surface-card rounded-xl border border-primary-container/5 shadow-soft hover:shadow-soft-hover hover:border-gold-light transition-all duration-300 relative overflow-hidden group cursor-pointer">
+                    <img alt="Gift Set Profesional"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        data-alt="A curated professional Gift Set displayed on a neutral cream background. The set includes a modern ceramic mug with a bamboo lid, a sleek wireless charger, and a minimalist notebook. The overall tone is contemporary, clean, and highly organized, reflecting a modern corporate environment with soft, flattering light."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhiCPjXlBF1pRGQLrMo5nr-0dh1ony2pB_quByKmHGPoQUm-Dfa83JqtP_fI1Tdfd2Zlur1R_Whol6R2JYN5kqnzg9gLrKB3JfP1RUqdGB7Qn5PC_WRsCvAkkVYaLdRdWLfmW_RWcblfzE1EsXD1CbbzV2eBY8ZtJVBL_oMGKR8JdtwTYkgr8LwoX_KR4KxP0YomBHOAijF2Mqg5mB3epPFSZLDHqmqLB6E60aTph_S00FVyOKuRYU" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary-container/80 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="font-title-lg text-title-lg text-white mb-1">Gift Set Profesional</h3>
+                    </div>
+                </div>
+                <!-- Card 4: Horizontal -->
+                <div
+                    class="surface-card rounded-xl border border-primary-container/5 shadow-soft hover:shadow-soft-hover hover:border-gold-light transition-all duration-300 md:col-span-2 relative overflow-hidden group cursor-pointer">
+                    <img alt="Merchandise Event"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        data-alt="A dynamic flat lay showcasing various event merchandise items. Customized apparel, including premium polo shirts and embroidered caps, alongside branded lanyards and enamel pins, arranged neatly on a light surface. The scene is bright and energetic, suitable for corporate retreats or large-scale conferences."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvVXdG9YIq6dAy-Oo3dMGr5EQxDHpNT5Zaco6TMuFr-vLi_7jk1hWJKTRDq4y-BuF3QidLfgAHgSkPPDpYJAHpkCFKfphvobZIP-txYN_zZ-_BlMV_Fuz6jMNrqxWwtjJcv8zS3OBzNiR1sFIH_lk1G60lIOiEXPzSJR7R4AsKGwog1YyqDaVV4uz6eDIHm4s-orkoUaQZj_G33wH3MyZHUuIwetEhbpzlA01n1DnGZ38NSq6jdtqK" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-primary-container/80 md:bg-gradient-to-r md:from-primary-container/90 md:to-transparent">
+                    </div>
+                    <div class="absolute bottom-0 md:top-0 left-0 p-6 md:p-8 flex flex-col justify-center h-full">
+                        <h3 class="font-headline-sm text-headline-sm text-white mb-2">Merchandise Event</h3>
+                        <p class="font-body-md text-body-md text-white/80 max-w-sm">Solusi merchandise custom untuk
+                            berbagai skala acara institusi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 3b. Paket Unggulan (Featured Packages) Section -->
+        <section id="paket" class="mb-[120px]">
+            <div class="mb-12 text-center">
+                <h2 class="font-headline-md text-headline-md text-primary-container mb-4">Paket Unggulan</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant">Rekomendasi paket best-seller untuk
+                    kelancaran acara Anda.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div
+                    class="surface-card rounded-xl border border-primary-container/5 shadow-soft overflow-hidden flex flex-col">
+                    <div class="h-64 relative">
+                        <img alt="Paket Eksekutif" class="object-cover w-full h-full"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8VBiN5NGmHF2MW_K5Q3usiqzX7rXZzLus_TASubiw0rAnL-KE2bB5U6lF6wqditKeMFkXJm0sXEGsja2ftDuo7-S-XPPZxyLeVjyJUJeCVnvSB1Ayds3PfYixPk82h9GIA5lD9V_WZa4MGbJxcM8NtsumQToK7lvB9Z5-TCgy3UAeP_biPIHiEqbEWssZBQD-F3c68ahlbOtMVxdYoU5R4fHei0JsnYH6lgKMtfts4Q2q-p1X1jxs" />
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-title-lg text-title-lg text-primary-container mb-2">Paket Eksekutif</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Notebook kulit
+                            premium, pulpen metal eksklusif, tumbler stainless, box packaging custom.</p>
+                        <div class="mt-auto">
+                            <p class="font-label-md text-label-md text-muted-slate mb-1">Mulai dari</p>
+                            <p class="font-headline-sm text-headline-sm text-gold-dark">Rp 150.000<span
+                                    class="text-sm font-normal text-on-surface-variant">/pcs</span></p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 2 -->
+                <div
+                    class="surface-card rounded-xl border border-primary-container/5 shadow-soft overflow-hidden flex flex-col relative">
+                    <div
+                        class="absolute top-4 right-4 z-10 bg-gold-light text-primary-container px-3 py-1 rounded text-xs font-semibold tracking-wider">
+                        BEST SELLER</div>
+                    <div class="h-64 relative">
+                        <img alt="Paket Seminar Basic" class="object-cover w-full h-full"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoCNZ3Zeu1DpHPm7W9mgcycE12TXJXdSIAaCl_zzEfFzZ9Rc5c4pKr6VLTryjYAP2eMtdXB1yeKPLiMQYsgWO6p4SgrtnbDDkyZu89uC6pdVXohFmnJTwTJ20y5ex080oSHSQNyMjpRIxcGo1fpvyru31H0p_4dh4vNk-ZeNZrX-LNPOKTVPksV-A1X5JxJv4NXgUn-vrM9NAFgyBm-2xBEpHAl1fPXdyS8KtvhtRYpGzdLXaFPTUU" />
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-title-lg text-title-lg text-primary-container mb-2">Paket Seminar Basic</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Tote bag kanvas,
+                            blocknote A5, pulpen standar, lanyard custom sablon.</p>
+                        <div class="mt-auto">
+                            <p class="font-label-md text-label-md text-muted-slate mb-1">Mulai dari</p>
+                            <p class="font-headline-sm text-headline-sm text-gold-dark">Rp 45.000<span
+                                    class="text-sm font-normal text-on-surface-variant">/pcs</span></p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 3 -->
+                <div
+                    class="surface-card rounded-xl border border-primary-container/5 shadow-soft overflow-hidden flex flex-col">
+                    <div class="h-64 relative">
+                        <img alt="Paket VIP Gift" class="object-cover w-full h-full"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKYGgXT6yRWd7zhRUUDzirkIPNxLnyb9lEIOR_PdFHLkRQgIt2vu40dP_ER7u-oXKVzHbMKdfUHjmJGCm8zoBuNIU7xHdMDqHwWbBD6H8FQUAeBLLGNB5a15JSSB_YZlgPaj4oh1Slymb2gssPKIT2PGcQcOIb2edNBzJ0xqtU1s5MkHAylwl2HCebkrfWQwbSUW2vq8lWpgV0Wlb2jUfcWxemJB-DP-qZ29--cAHGbu5G88maweU6" />
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-title-lg text-title-lg text-primary-container mb-2">Paket VIP Gift</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Set kado eksklusif
+                            dengan kotak kayu, powerbank custom, flashdisk kartu, dan mug keramik.</p>
+                        <div class="mt-auto">
+                            <p class="font-label-md text-label-md text-muted-slate mb-1">Mulai dari</p>
+                            <p class="font-headline-sm text-headline-sm text-gold-dark">Rp 250.000<span
+                                    class="text-sm font-normal text-on-surface-variant">/pcs</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 4. Value Propositions -->
+        <!-- 4b. Testimoni (Testimonials) Section -->
+        <section class="mb-[120px]">
+            <div class="mb-12 text-center">
+                <h2 class="font-headline-md text-headline-md text-primary-container mb-4">Testimoni Klien</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant">Apa kata mereka yang telah mempercayakan
+                    kebutuhan corporate gift-nya kepada kami.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="surface-card p-8 rounded-xl border border-primary-container/5 shadow-soft flex flex-col">
+                    <span class="material-symbols-outlined text-[40px] text-gold-light mb-4">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface-variant italic mb-6 flex-grow">"Kualitas seminar
+                        kit sangat memuaskan dan selesai tepat waktu untuk acara tahunan kami. Layanan yang sangat
+                        profesional."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-gold-light font-bold">
+                            AS</div>
+                        <div>
+                            <h4 class="font-label-md text-label-md text-primary-container">Bpk. Andi S.</h4>
+                            <p class="text-sm text-muted-slate">HR Manager, PT Bina Nusantara</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="surface-card p-8 rounded-xl border border-primary-container/5 shadow-soft flex flex-col">
+                    <span class="material-symbols-outlined text-[40px] text-gold-light mb-4">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface-variant italic mb-6 flex-grow">"Desain custom
+                        yang ditawarkan sangat fleksibel. Hasil cetak logo pada tumbler sangat rapi dan presisi."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-gold-light font-bold">
+                            RM</div>
+                        <div>
+                            <h4 class="font-label-md text-label-md text-primary-container">Ibu Rina M.</h4>
+                            <p class="text-sm text-muted-slate">Event Coordinator, Tech Startup</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="surface-card p-8 rounded-xl border border-primary-container/5 shadow-soft flex flex-col">
+                    <span class="material-symbols-outlined text-[40px] text-gold-light mb-4">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface-variant italic mb-6 flex-grow">"Pelayanan
+                        responsif sejak awal inquiry hingga pengiriman barang. Sangat merekomendasikan untuk corporate
+                        gift VIP."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-gold-light font-bold">
+                            DW</div>
+                        <div>
+                            <h4 class="font-label-md text-label-md text-primary-container">Bpk. Denny W.</h4>
+                            <p class="text-sm text-muted-slate">Direktur Operasional</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 4c. FAQ Section -->
+        <section class="mb-6">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-headline-md text-headline-md text-primary-container mb-4">Pertanyaan Umum (FAQ)</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Informasi penting seputar pemesanan dan
+                        layanan kami.</p>
+                </div>
+                <div class="space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="surface-card p-6 rounded-xl border border-primary-container/5 shadow-soft">
+                        <h3 class="font-title-lg text-title-lg text-primary-container mb-2">Berapa Minimum Order
+                            Quantity (MOQ) untuk pesanan custom?</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">MOQ bervariasi tergantung jenis
+                            produk. Umumnya, untuk seminar kit standar MOQ adalah 50 pcs, sedangkan untuk corporate gift
+                            eksklusif bisa dipesan mulai dari 20 pcs.</p>
+                    </div>
+                    <!-- FAQ Item 2 -->
+                    <div class="surface-card p-6 rounded-xl border border-primary-container/5 shadow-soft">
+                        <h3 class="font-title-lg text-title-lg text-primary-container mb-2">Apakah saya bisa menggunakan
+                            logo perusahaan sendiri?</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Tentu saja. Kami menyediakan
+                            layanan custom penuh meliputi pencetakan logo (sablon, grafir laser, embos, dll) sesuai
+                            dengan material produk yang dipilih.</p>
+                    </div>
+                    <!-- FAQ Item 3 -->
+                    <div class="surface-card p-6 rounded-xl border border-primary-container/5 shadow-soft">
+                        <h3 class="font-title-lg text-title-lg text-primary-container mb-2">Bagaimana sistem pengiriman
+                            untuk luar kota?</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Kami melayani pengiriman ke seluruh
+                            Indonesia bekerja sama dengan jasa ekspedisi cargo terpercaya untuk memastikan barang tiba
+                            dengan aman dan efisien secara biaya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Global WhatsApp CTA Banner -->
+    <section class="pb-12 pt-0 px-margin-mobile md:px-margin-desktop">
+        <div
+            class="max-w-4xl mx-auto bg-gradient-to-r from-primary-container via-primary-container/95 to-primary-container text-white rounded-2xl p-8 md:p-10 shadow-soft text-center relative overflow-hidden border border-gold-light/20">
+            <div class="relative z-10 max-w-2xl mx-auto space-y-4">
+                <h2 class="font-headline-md text-headline-sm md:text-headline-md text-gold-light font-bold">Siap Membuat
+                    Seminar Kit Anda?</h2>
+                <p class="font-body-md text-body-md text-white/80 max-w-xl mx-auto text-sm md:text-base">Hubungi tim
+                    ahli kami untuk konsultasi sampel produk, simulasi desain logo, dan penawaran harga terbaik sesuai
+                    anggaran Anda.</p>
+                <div class="pt-2">
+                    <a href="https://wa.me/" target="_blank"
+                        class="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebd59] text-white px-6 py-3 rounded-xl font-bold text-sm md:text-base shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                        </svg>
+                        Hubungi Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-container border-t border-outline-variant/20 w-full text-white">
+        <div
+            class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="flex flex-col space-y-4">
+                <a href="index.html" class="text-headline-sm font-headline-sm font-bold text-gold-light">NAMA BRAND</a>
+                <p class="font-body-md text-body-md text-white/80">Solusi terpercaya pembuatan Seminar Kit, Corporate
+                    Gift, dan Merchandise custom berkualitas tinggi untuk instansi dan perusahaan nasional.</p>
+                <p class="text-xs text-white/50">© 2026 NAMA BRAND. All rights reserved.</p>
+            </div>
+            <div class="flex flex-col space-y-3">
+                <h4 class="font-label-md text-label-md text-gold-light font-bold mb-2">Navigasi Utama</h4>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="index.html">Beranda</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="tentang.html">Tentang Kami</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="produk.html">Katalog Produk</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="paket.html">Paket Hemat</a>
+            </div>
+            <div class="flex flex-col space-y-3">
+                <h4 class="font-label-md text-label-md text-gold-light font-bold mb-2">Kategori Produk</h4>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="seminarkit-custom.html">Seminar Kit Custom</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="corporategits.html">Corporate Gifts VIP</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="galeri.html">Galeri Portofolio</a>
+                <a class="font-body-md text-body-md text-white/70 hover:text-gold-light transition-all"
+                    href="blog.html">Blog & Wawasan</a>
+            </div>
+            <div class="flex flex-col space-y-3">
+                <h4 class="font-label-md text-label-md text-gold-light font-bold mb-2">Hubungi Kami</h4>
+                <p class="text-sm text-white/70">Jl. Raya Utama No. 123, Jakarta</p>
+                <p class="text-sm text-white/70">WhatsApp: +62 812-3456-7890</p>
+                <p class="text-sm text-white/70">Email: info@namabrand.com</p>
+                <a href="kontak.html"
+                    class="inline-block bg-gold-light text-primary-container px-4 py-2 rounded text-xs font-bold hover:bg-gold-dark hover:text-white transition-all text-center mt-2">Halaman
+                    Kontak</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
